@@ -1,11 +1,11 @@
-import './App.css'
 import Layout from './layout/Layout'
+import Menu from './components/Menu'
 
 function App() {
 
   return (
     <Layout>
-      <h1>Hello, World!</h1>
+        <Menu />
     </Layout>
   )
 }
