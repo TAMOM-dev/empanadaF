@@ -1,0 +1,25 @@
+import { Search } from "lucide-react"
+
+export default function Menu() {
+    return ( 
+        <div className="flex justify-between m-20">
+            <h2 className="text-2xl font-bold mb-4 text-amber-500">Menu</h2>
+
+            {/* Search bar and filters */}
+            <SearchBar />
+        </div>
+    )
+}
+
+function SearchBar() {
+
+    return (
+        <div className="flex relative px-4">
+            <Search 
+                className="absolute left-6 top-1/3 transform -translate-y-1/2 text-amber-500 "
+                strokeWidth={1}
+            />
+            <input type="text" placeholder="Search products..." className="bg-white text-amber-900 placeholder:text-amber-500 border border-amber-300 focus:outline-none focus:ring-2 focus:ring-amber-500 h-8 px-8" />
+        </div>
+    )
+}
