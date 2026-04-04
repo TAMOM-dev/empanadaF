@@ -3,7 +3,7 @@ import ProductList from "./ProductList"
 import { useProduct } from "../hooks/useProduct"
 
 export default function Menu() {
-    const { product, deleteProduct, addProduct } = useProduct()
+    const { product, deleteProduct, addProduct, updateProduct } = useProduct()
 
     return ( 
         <div className=" m-20">
@@ -19,6 +19,7 @@ export default function Menu() {
                     products={product}
                     onDelete={deleteProduct}
                     addProduct={addProduct}
+                    updateProduct={updateProduct}
                 />
             </div>
 
