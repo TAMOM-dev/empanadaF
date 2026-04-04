@@ -15,23 +15,29 @@ const ProductForm = ({ addProduct }) => {
     }
 
     return (
-        <form onSubmit={handleSubmit}>
-            <h2>Create Product</h2>
+        <form onSubmit={handleSubmit} className="bg-gray-50 w-sm flex flex-col items-center px-2 py-6 border border-amber-500" >
+            <div className="flex justify-between items-center mb-4">
+                <h2>Add Product</h2>
+            </div>
 
-            <input 
-                type="text"
-                placeholder="Name" 
-                value={name}
-                onChange={(e) => setName(e.target.value)}
-            />
-            <input 
-                type="number"
-                placeholder="Price"
-                value={price}
-                onChange={(e) => setPrice(e.target.value)}
-            />
+            <div className="flex gap-4">
+                <input className="w-36 border border-amber-300 focus:outline-none focus:ring-2 focus:ring-amber-500 h-8 px-4"
+                    type="text"
+                    placeholder="Name" 
+                    value={name}
+                    onChange={(e) => setName(e.target.value)}
+                />
+                <input className="w-36 border border-amber-300 focus:outline-none focus:ring-2 focus:ring-amber-500 h-8 px-4 "
+                    type="number"
+                    placeholder="Price"
+                    value={price}
+                    onChange={(e) => setPrice(e.target.value)}
+                />
 
-            <button type="submit">Save</button>
+            </div>
+            <div className="w-full flex justify-end">
+                <button type="submit" className="bg-amber-500 text-white px-4 py-2 rounded items mt-6">Add</button>
+            </div>
         </form>
     )
 }

@@ -1,5 +1,6 @@
 import Layout from './layout/Layout'
 import Menu from './components/Menu'
+import ProductForm from './components/ProductForm'
 
 function App() {
 
