@@ -3,9 +3,9 @@ import { useState  } from "react";
 export const useProduct = () => {
     const [product, setProduct] = useState([])
 
-    // Manipulation of products
-    const addProduct = (product) => {
-        setProduct([...product, {...product, id: Date.now() }])
+    
+    const addProduct = (newProduct) => {
+        setProduct(prev => [...prev, { ...newProduct, id: Date.now() }])
     }
 
     const updateProduct = (id, updatedProduct) => {

@@ -1,6 +1,6 @@
 import { useState } from "react";
 
-const ProductForm = ({ addProduct }) => {
+const ProductForm = ({ addProduct, onClose }) => {
     const [name, setName] = useState('')
     const [price, setPrice] = useState('')
 
@@ -10,9 +10,12 @@ const ProductForm = ({ addProduct }) => {
 
         setName('')
         setPrice('')
-
-        if (onclose) onclose();
+    
+        if (onClose) onClose();
+        
+        
     }
+
 
     return (
         <form onSubmit={handleSubmit} className="bg-gray-50 w-sm flex flex-col items-center px-2 py-6 border border-amber-500" >

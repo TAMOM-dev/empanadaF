@@ -1,13 +1,30 @@
 import { Search } from "lucide-react"
+import ProductList from "./ProductList"
+import { useProduct } from "../hooks/useProduct"
 
 export default function Menu() {
-    return ( 
-        <div className="flex justify-between m-20">
-            <h2 className="text-2xl font-bold mb-4 text-amber-500">Menu</h2>
+    const { product, deleteProduct, addProduct } = useProduct()
 
-            {/* Search bar and filters */}
-            <SearchBar />
+    return ( 
+        <div className=" m-20">
+            <div className="flex justify-between">
+                <h2 className="text-2xl font-bold mb-4 text-amber-500">Menu</h2>
+
+                {/* Search bar and filters */}
+                <SearchBar />
+            </div>
+            
+            <div className="mt-20">
+                <ProductList 
+                    products={product}
+                    onDelete={deleteProduct}
+                    addProduct={addProduct}
+                />
+            </div>
+
+
         </div>
+        
     )
 }
 
